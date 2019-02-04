@@ -1,5 +1,5 @@
 #Design 1
-![](https://ibb.co/RQZZdSy)
+![](https://ibb.co/bB8TLZj)
 
 #Design 2
 ![](https://ibb.co/bB8TLZj)
