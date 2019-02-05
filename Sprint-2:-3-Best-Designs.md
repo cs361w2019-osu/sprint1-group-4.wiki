@@ -8,3 +8,4 @@ Duncan's 2nd UI Design
 
 ## Design 3:
 Man's 1st UI Design
+![](https://66.media.tumblr.com/fd582d117237da65a6caa29dcdfe7ecc/tumblr_pmf51gemur1wyy1q1_1280.jpg)
