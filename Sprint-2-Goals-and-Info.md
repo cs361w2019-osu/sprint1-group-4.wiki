@@ -13,3 +13,4 @@ Web based application. Able to be accessed from a computer or phone.
 * Start button will disappear and be replaced by reset button
 * The player is unable to drag ship into a incorrect position
 * Turn indicator - indicates whether the player or the computer has a turn
+* Add 1 through 10 on rows and A through J on columns
