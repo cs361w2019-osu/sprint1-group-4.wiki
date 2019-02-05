@@ -4,7 +4,7 @@
 
 #Design 2
 
-<a href="https://ibb.co/RQZZdSy"><img src="https://i.ibb.co/QYzztcd/001.jpg" alt="Duncan-D2-CS361-Sprint2-UI1" border="0"></a>
+<a href="https://ibb.co/NN0Mhsb"><img src="https://i.ibb.co/dpNR9rx/001.jpg" alt="Duncan-D2-CS361-Sprint2-UI1" border="0"></a>
 
 #Design 3
 
