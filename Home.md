@@ -1,6 +1,6 @@
 # GROUP 4 WIKI
 Winter 2019<br>
-Hunter<br>
+Duncan<br>
 Truman<br>
 Man<br>
 Daniel Adams <br>
