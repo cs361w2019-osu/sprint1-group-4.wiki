@@ -8,6 +8,7 @@ Duncan Hunter, Truman Hess, Man Ha, and Daniel Adams <br>
 [4.) Definition of Done](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-1:-Definition-of-Done)<br>
 
 ## SPRINT 2
+<a href="https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-2:-3.)-Daniel's-UI-Designs">3a.) Daniel's UI</a>
 [2.) Target Platform](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-2:-2.)-Target-Platform-&-User)<br>
 [3a.) Daniel's UI](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-2:-3.)-Daniel's-UI-Designs)<br>
 [3b.) Duncan's UI](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-2:-3.)<br>
