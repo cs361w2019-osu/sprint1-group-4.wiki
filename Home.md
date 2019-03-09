@@ -1,5 +1,5 @@
 # GROUP 4 WIKI
-Winter 2019<br>
+### Winter 2019<br>
 Duncan Hunter<br>
 Truman Hess<br>
 Man Ha<br>
@@ -21,10 +21,10 @@ Welcome to the sprint1-group-4 wiki!<br>
 [5.) Final UI Design](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-2:-5.)<br>
 [6.) Nielsen's 5 quality components of usability](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-2:-6.)<br>
 
-SPRINT 3<br>
+## SPRINT 3<br>
 [2.) User Stories for New Features](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-3:-2.)<br>
 
-SPRINT 4<br>
+## SPRINT 4<br>
 [2.) User stories for New Features](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-4:-2.)<br>
 [3a.) UML Class Diagram (Before)](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-4:-3.a.)<br>
 [3b.) UML Class Diagram (After)](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-4:-3.b.)<br>
