@@ -19,12 +19,12 @@ Duncan Hunter, Truman Hess, Man Ha, and Daniel Adams <br>
 <a href="https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-2:-6.)-Nielsen's-5-quality-components-of-usability">6.) Nielsen's 5 quality components of usability</a><br>
 
 ## SPRINT 3<br>
-[2.) User Stories for New Features](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-3:-2.)<br>
+<a href="https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-3:-2.)-User-Stories-for-New-Features">2.) User Stories for New Features</a><br>
 
 ## SPRINT 4<br>
-[2.) User stories for New Features](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-4:-2.)<br>
-[3a.) UML Class Diagram (Before)](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-4:-3.a.)<br>
-[3b.) UML Class Diagram (After)](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-4:-3.b.)<br>
-[3c.) UML State Diagram (After)](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-4:-3.c.)<br>
-[3c.) UML State Diagram (After) by Man](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/UML-State-Diagram-by-Man-Ha)<br>
-[3d.) UML Sequence Diagram (After)](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-4:-3.d.)<br>
+<a href="https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-4:-2.)-User-Stories-for-New-Features">2.) User stories for New Features</a><br>
+<a href="https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-4:-3.a.)-UML-Class-Diagram-(Before)-Design-by-Truman-Hess">3a.) UML Class Diagram (Before)</a><br>
+<a href="https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-4:-3.b.)-UML-Class-Diagram---After">3b.) UML Class Diagram (After)</a><br>
+<a href="https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-4:-3.c.)-UML-State-Diagram">3c.) UML State Diagram (After)</a><br>
+<a href="https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-4:-3.c.)-UML-State-Diagram-(After)-by-Man-Ha">3c.) UML State Diagram (After) by Man</a><br>
+<a href="https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-4:-3.d.)UML-Sequence-Diagram(After)-by-Man-Ha">3d.) UML Sequence Diagram (After)</a><br>
