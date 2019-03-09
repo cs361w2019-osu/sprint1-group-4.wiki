@@ -1,8 +1,8 @@
 # GROUP 4 WIKI
 Winter 2019<br>
-Duncan<br>
-Truman<br>
-Man<br>
+Duncan Hunter<br>
+Truman Hess<br>
+Man Ha<br>
 Daniel Adams <br>
 Welcome to the sprint1-group-4 wiki!<br>
 
