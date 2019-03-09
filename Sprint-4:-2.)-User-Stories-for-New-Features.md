@@ -1,4 +1,3 @@
-As a user, _ so that _
 ## SUBMARINE
 **1.)** As a user, I want to have a submarine in my fleet that can be placed under the other ships in my fleet.<br>
 **2.)** As a user, I want to be able to visually identify which ship is the submarine so that I know that I can place it under my current ships.<br>
