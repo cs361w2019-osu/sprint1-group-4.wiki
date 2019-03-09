@@ -1,6 +1,6 @@
 # GROUP 4 WIKI
 ### Winter 2019<br>
-Welcome to the sprint1-group-4 wiki!<br>
+Welcome to the group 4 wiki for CS361!<br>
 Duncan Hunter, Truman Hess, Man Ha, and Daniel Adams <br>
 
 ## SPRINT 1<br>
