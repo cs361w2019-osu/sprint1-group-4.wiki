@@ -1,10 +1,7 @@
 # GROUP 4 WIKI
 ### Winter 2019<br>
-Duncan Hunter<br>
-Truman Hess<br>
-Man Ha<br>
-Daniel Adams <br>
 Welcome to the sprint1-group-4 wiki!<br>
+Duncan Hunter, Truman Hess, Man Ha, and Daniel Adams <br>
 
 ## SPRINT 1<br>
 [3.) User Stories](https://github.com/cs361w2019-osu/sprint1-group-4/wiki/Sprint-1:-User-Stories)<br>
